@@ -1,0 +1,31 @@
+Best number of probes: 20
+
+Cross-validation accuracy: 0.5547759167043911
+
+Cross-validation error: 0.44522408329560886
+
+Cross-validation score: 0.35477591670439107
+
+Cross-validation ROC-AUC OvR: 0.8899373616684767
+
+Cross-validation ROC-AUC OvO: 0.8879153736190049
+
+              precision    recall  f1-score   support
+
+   TCGA-BLCA       0.31      0.21      0.25       322
+   TCGA-BRCA       0.43      0.59      0.50       613
+   TCGA-CESC       0.31      0.18      0.23       238
+   TCGA-COAD       0.39      0.38      0.39       314
+   TCGA-HNSC       0.35      0.47      0.40       421
+   TCGA-KIRC       0.48      0.38      0.42       248
+   TCGA-KIRP       0.46      0.50      0.48       220
+   TCGA-LIHC       0.97      0.99      0.98       262
+   TCGA-LUAD       0.52      0.51      0.52       362
+   TCGA-LUSC       0.41      0.26      0.32       287
+   TCGA-PRAD       0.99      0.99      0.99       393
+   TCGA-THCA       0.99      1.00      0.99       405
+   TCGA-UCEC       0.46      0.44      0.45       333
+
+    accuracy                           0.55      4418
+   macro avg       0.54      0.53      0.53      4418
+weighted avg       0.55      0.55      0.55      4418

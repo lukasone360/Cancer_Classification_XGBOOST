@@ -1,0 +1,21 @@
+Known-test accuracy: 0.9717194570135747
+
+              precision    recall  f1-score   support
+
+   TCGA-BLCA       0.98      0.98      0.98        64
+   TCGA-BRCA       0.99      1.00      1.00       123
+   TCGA-CESC       0.98      0.88      0.92        48
+   TCGA-COAD       1.00      1.00      1.00        63
+   TCGA-HNSC       0.97      0.99      0.98        84
+   TCGA-KIRC       0.96      0.92      0.94        50
+   TCGA-KIRP       0.91      0.95      0.93        44
+   TCGA-LIHC       1.00      1.00      1.00        52
+   TCGA-LUAD       0.95      0.97      0.96        72
+   TCGA-LUSC       0.94      0.88      0.91        57
+   TCGA-PRAD       0.99      1.00      0.99        79
+   TCGA-THCA       1.00      1.00      1.00        81
+   TCGA-UCEC       0.93      0.97      0.95        67
+
+    accuracy                           0.97       884
+   macro avg       0.97      0.96      0.97       884
+weighted avg       0.97      0.97      0.97       884

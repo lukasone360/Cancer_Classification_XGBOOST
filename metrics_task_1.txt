@@ -1,0 +1,33 @@
+Cross-validation folds: 5
+
+Cross-validation accuracy: 0.9660479855138071
+
+Cross-validation error: 0.033952014486192846
+
+Cross-validation ROC-AUC OvR: 0.9977839144895173
+
+Cross-validation ROC-AUC OvO: 0.9976507015137336
+
+Average fold accuracy: 0.9660472064076087
+
+Average fold error: 0.033952793592391214
+
+              precision    recall  f1-score   support
+
+   TCGA-BLCA       0.97      0.95      0.96       322
+   TCGA-BRCA       0.99      1.00      1.00       613
+   TCGA-CESC       0.97      0.90      0.93       238
+   TCGA-COAD       0.99      1.00      0.99       314
+   TCGA-HNSC       0.95      0.95      0.95       421
+   TCGA-KIRC       0.96      0.97      0.96       248
+   TCGA-KIRP       0.96      0.94      0.95       220
+   TCGA-LIHC       1.00      0.99      0.99       262
+   TCGA-LUAD       0.93      0.95      0.94       362
+   TCGA-LUSC       0.86      0.86      0.86       287
+   TCGA-PRAD       1.00      1.00      1.00       393
+   TCGA-THCA       1.00      1.00      1.00       405
+   TCGA-UCEC       0.95      0.98      0.97       333
+
+    accuracy                           0.97      4418
+   macro avg       0.96      0.96      0.96      4418
+weighted avg       0.97      0.97      0.97      4418

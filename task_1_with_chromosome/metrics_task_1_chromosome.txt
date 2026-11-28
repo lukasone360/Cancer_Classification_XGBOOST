@@ -1,0 +1,37 @@
+Cross-validation folds: 5
+
+Cross-validation accuracy: 0.9658216387505658
+
+Cross-validation error: 0.03417836124943413
+
+Cross-validation ROC-AUC OvR: 0.9977839798895187
+
+Cross-validation ROC-AUC OvO: 0.9976512816674532
+
+Average fold accuracy: 0.9658214745084374
+
+Average fold error: 0.0341785254915626
+
+Selected features: 5023
+
+Selected chromosome features: 23
+
+              precision    recall  f1-score   support
+
+   TCGA-BLCA       0.97      0.95      0.96       322
+   TCGA-BRCA       0.99      1.00      1.00       613
+   TCGA-CESC       0.96      0.90      0.93       238
+   TCGA-COAD       0.99      1.00      0.99       314
+   TCGA-HNSC       0.94      0.95      0.95       421
+   TCGA-KIRC       0.96      0.96      0.96       248
+   TCGA-KIRP       0.95      0.94      0.95       220
+   TCGA-LIHC       1.00      0.99      0.99       262
+   TCGA-LUAD       0.94      0.96      0.95       362
+   TCGA-LUSC       0.87      0.85      0.86       287
+   TCGA-PRAD       1.00      1.00      1.00       393
+   TCGA-THCA       1.00      1.00      1.00       405
+   TCGA-UCEC       0.95      0.98      0.96       333
+
+    accuracy                           0.97      4418
+   macro avg       0.96      0.96      0.96      4418
+weighted avg       0.97      0.97      0.97      4418

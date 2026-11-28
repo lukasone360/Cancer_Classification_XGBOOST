@@ -1,0 +1,15 @@
+# Large source and intermediate datasets (kept locally)
+*.parquet
+probes_info.csv
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+.matplotlib_cache/
+**/mplconfig/
+
+# Local OS/editor metadata
+.DS_Store
+.idea/
+.vscode/
+
